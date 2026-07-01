@@ -1,9 +1,28 @@
-This is a toy project called Mist.
+# Redis-inspired In-Memory Key-Value Store
 
-This intends to implement an in memory database ( something like redis ), no external library is used here for handling server client connects.
+A Redis-inspired in-memory key-value database built in C++ to understand networking and systems programming fundamentals.
 
-This project works at the socket layer.
+## Features
 
-The main goal is the get to know how these thing actually work under the hood. The learning that will come as a result is going to be immense and is one of the main attractions for doing this.
+- TCP Socket Server
+- Event-driven I/O using poll()
+- Concurrent Client Handling
+- Custom Binary Protocol
+- SET / GET / DEL Commands
+- Interactive Client
+- Pipeline Testing
+- In-memory Storage
 
-It is called Mist because it is intends to say 'Memory IS fasTer' ( makes sense ).
+## Tech Stack
+
+- C++
+- POSIX Sockets
+- poll()
+- STL
+
+## Future Work
+
+- TTL
+- Persistence
+- INFO Command
+- LRU Eviction
